@@ -1,5 +1,7 @@
 # Math_Essay
 
+**Last Updated:** 2026-01-10
+
 A repository for organizing and managing mathematical essays, proofs, and related documentation.
 
 ## 📖 About
@@ -12,7 +14,7 @@ This repository serves as a structured collection of mathematical essays coverin
 
 1. **Clone the repository**
    ```bash
-   git clone http://local_proxy@127.0.0.1:47085/git/KangWoner/Math_Essay
+   git clone http://local_proxy@127.0.0.1:38607/git/KangWoner/Math_Essay
    cd Math_Essay
    ```
 
@@ -76,7 +78,7 @@ Essays should include:
 
 ### File Naming
 - Use lowercase with hyphens: `fundamental-theorem-calculus.md`
-- Include dates for drafts: `2025-11-18-draft-topic.md`
+- Include dates for drafts: `2026-01-10-draft-topic.md`
 - Be descriptive and specific
 
 ### Commit Messages
@@ -137,4 +139,6 @@ For questions or suggestions, please open an issue in the repository.
 
 ---
 
-**Note:** This is a new repository. Structure and conventions will evolve as the project grows. See CLAUDE.md for the most up-to-date guidelines.
+**Repository Status:** Initialized with foundational documentation. Ready for content development.
+
+**Note:** This repository is actively maintained. Structure and conventions will evolve as the project grows. See CLAUDE.md for the most up-to-date guidelines and comprehensive AI assistant instructions.
