@@ -26,23 +26,31 @@
 Mathematical essay repository - designed for creating, organizing, and managing mathematical essays, proofs, and related documentation.
 
 ### Technology Stack
-**Note:** To be determined as project develops. Potential technologies:
-- LaTeX for mathematical typesetting
-- Markdown for documentation
-- Python for computational mathematics
-- Jupyter notebooks for interactive content
+- **Frontend:** HTML5, CSS3, JavaScript (vanilla)
+- **Math Rendering:** MathJax 3
+- **Hosting:** GitHub Pages
+- **Documentation:** Markdown for essays
+- **Optional:** LaTeX for complex mathematical typesetting
+- **Optional:** Python for computational mathematics
+- **Optional:** Jupyter notebooks for interactive content
 
 ### Project Goals
 - Organize mathematical essays and content
 - Maintain clear documentation structure
 - Support collaborative mathematical writing
 - Enable version control for mathematical content
+- Provide a public-facing website for showcasing mathematical essays
+
+### Website
+**Live Website:** https://kangwoner.github.io/Math_Essay/
+
+The repository includes a static website built with HTML, CSS, and JavaScript that showcases the mathematical essays and provides an accessible interface for visitors.
 
 ---
 
 ## 📊 Repository Status
 
-**Current State:** Initialized with foundational documentation (CLAUDE.md, README.md, .gitignore)
+**Current State:** Initialized with foundational documentation and website infrastructure
 
 ### Branch Information
 - **Main Branch:** Not yet established
@@ -64,6 +72,11 @@ Mathematical essay repository - designed for creating, organizing, and managing 
 ```
 Math_Essay/
 ├── .git/                      # Git version control
+├── index.html                 # Main website homepage
+├── css/                       # Website stylesheets
+│   └── style.css
+├── js/                        # JavaScript files
+│   └── main.js
 ├── essays/                    # Main essay content
 │   ├── calculus/             # Essays by topic
 │   ├── algebra/
@@ -78,6 +91,8 @@ Math_Essay/
 ├── scripts/                  # Utility scripts
 ├── notebooks/               # Jupyter notebooks (if applicable)
 ├── docs/                    # Additional documentation
+├── _config.yml              # GitHub Pages configuration
+├── .nojekyll                # Disable Jekyll processing
 ├── .gitignore              # Git ignore rules
 ├── README.md               # Project introduction
 ├── CLAUDE.md               # This file - AI assistant guide
@@ -88,6 +103,8 @@ Math_Essay/
 
 | Directory | Purpose | Conventions |
 |-----------|---------|-------------|
+| `css/` | Website stylesheets | Modern, responsive CSS |
+| `js/` | JavaScript files | Vanilla JS for interactivity |
 | `essays/` | Published or near-complete essays | Organized by mathematical topic |
 | `drafts/` | Works in progress | Use descriptive filenames with dates |
 | `resources/` | Supporting files | Keep organized by type (images, data, etc.) |

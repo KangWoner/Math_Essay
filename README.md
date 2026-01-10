@@ -4,6 +4,8 @@
 
 A repository for organizing and managing mathematical essays, proofs, and related documentation.
 
+**🌐 Website:** [https://kangwoner.github.io/Math_Essay/](https://kangwoner.github.io/Math_Essay/)
+
 ## 📖 About
 
 This repository serves as a structured collection of mathematical essays covering various topics in mathematics. It provides a version-controlled environment for collaborative mathematical writing and documentation.
@@ -48,14 +50,21 @@ This repository serves as a structured collection of mathematical essays coverin
 
 ```
 Math_Essay/
+├── index.html       # Main website homepage
+├── css/             # Website stylesheets
+│   └── style.css
+├── js/              # JavaScript files
+│   └── main.js
 ├── essays/          # Published essays organized by topic
 ├── drafts/          # Works in progress
 ├── resources/       # Supporting materials (images, data, references)
 ├── templates/       # Document templates
 ├── scripts/         # Utility scripts
-├── docs/           # Additional documentation
-├── CLAUDE.md       # AI assistant guide
-└── README.md       # This file
+├── docs/            # Additional documentation
+├── _config.yml      # GitHub Pages configuration
+├── .nojekyll        # Disable Jekyll processing
+├── CLAUDE.md        # AI assistant guide
+└── README.md        # This file
 ```
 
 ## 📝 Contributing
@@ -120,6 +129,7 @@ This repository supports collaborative mathematical writing:
 
 ## 📖 Resources
 
+- **Website:** [https://kangwoner.github.io/Math_Essay/](https://kangwoner.github.io/Math_Essay/)
 - [CLAUDE.md](./CLAUDE.md) - Comprehensive guide for AI assistants
 - LaTeX documentation: https://www.latex-project.org/
 - Markdown guide: https://www.markdownguide.org/

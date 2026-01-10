@@ -1,0 +1,27 @@
+# GitHub Pages Configuration for Math_Essay Repository
+
+# Site settings
+title: "Math Essay"
+description: "Mathematical essays, proofs, and documentation covering various topics in mathematics"
+author: "Math Essay Repository"
+url: "https://kangwoner.github.io"
+baseurl: "/Math_Essay"
+
+# Build settings
+markdown: kramdown
+theme: null
+
+# Exclude files from processing
+exclude:
+  - .git
+  - .gitignore
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# Include files
+include:
+  - .nojekyll
